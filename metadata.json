@@ -1,0 +1,5 @@
+{
+  "name": "OmniSearch AI - Windows Agent",
+  "description": "An intelligent LLM-powered interface for Windows file management. It translates natural language into optimized Everything Search (es.exe) and PowerShell commands, featuring command visualization and syntax explanation.",
+  "requestFramePermissions": []
+}
